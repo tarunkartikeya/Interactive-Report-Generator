@@ -13,8 +13,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-SPRING_BOOT_URL = "http://localhost:8005"
-NODE_JS_URL = "http://localhost:5000"
+SPRING_BOOT_URL = "https://interactiveuireportgenerator-production.up.railway.app"
+NODE_JS_URL = "https://nodeservice-production.up.railway.app"
 
 @app.get("/health")
 def gateway_health():
